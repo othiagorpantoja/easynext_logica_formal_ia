@@ -1,0 +1,19 @@
+# Dependências do projeto de Lógica Formal em IA
+
+# Para manipulação simbólica e matemática
+sympy>=1.9
+
+# Para estruturas de dados e algoritmos
+networkx>=2.6
+
+# Para testes
+pytest>=6.2
+
+# Para análise de dados (opcional)
+numpy>=1.21
+
+# Para visualização (opcional)
+matplotlib>=3.4
+
+# Para processamento de texto (opcional)
+nltk>=3.6
